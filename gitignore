@@ -1,0 +1,9 @@
+dist
+node_modules
+build
+server-log.txt
+.gradle
+app/build
+build
+local.properties
+*.apk
